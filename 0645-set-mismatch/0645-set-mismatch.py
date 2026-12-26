@@ -1,10 +1,9 @@
 class Solution(object):
     def findErrorNums(self, nums):
 
-        duplicate = -1
-        missing = -1
+        duplicate = 0
+        missing = 0
 
-        # First loop: Find duplicate
         for num in nums:
 
             index = abs(num) - 1
@@ -15,7 +14,6 @@ class Solution(object):
             else:
                 nums[index] = -nums[index]
 
-        # Second loop: Find missing
         for i in range(len(nums)):
 
             if nums[i] > 0:
