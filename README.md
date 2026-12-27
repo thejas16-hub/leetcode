@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thejas16-hub/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/thejas16-hub/leetcode/tree/master/0013-roman-to-integer) |
 | [0645-set-mismatch](https://github.com/thejas16-hub/leetcode/tree/master/0645-set-mismatch) |
 ## Math
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thejas16-hub/leetcode/tree/master/0001-two-sum) |
 | [0485-max-consecutive-ones](https://github.com/thejas16-hub/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/thejas16-hub/leetcode/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/thejas16-hub/leetcode/tree/master/1470-shuffle-the-array) |
