@@ -10,15 +10,15 @@ class Solution(object):
             if nums[mid] == 0:
                 nums[low], nums[mid] = nums[mid], nums[low]
 
-                low += 1
-                mid += 1
+                low += 1    #index shifters
+                mid += 1    #index shifters
 
             elif nums[mid] == 1:
-                mid += 1
+                mid += 1    #index shifters
 
             else:
                 nums[mid], nums[high] = nums[high], nums[mid]
 
-                high -= 1
+                high -= 1    #index shifters
 
         return nums
